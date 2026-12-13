@@ -1,89 +1,249 @@
 <!DOCTYPE html>
-<html lang="es">
-<head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Hola brous</title>
-    <link rel="stylesheet" href="css/output.css">
-</head>
-<body class="bg-gray-900">
-    <header class="border-b border-white/10">
-        <nav class="mx-auto flex max-w-7xl gap-6 px-6 py-4 text-sm font-medium text-gray-300 lg:px-8">
-            <a href="#cv" class="hover:text-white">CV</a>
-            <a href="#portfolio" class="hover:text-white">Portfolio</a>
-            <a href="#contact" class="hover:text-white">Contacto</a>
-        </nav>
-    </header>
+<html lang="es-CL">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
 
-    <div class="bg-gray-900 py-24 sm:py-32">
-        <div class="mx-auto max-w-2xl px-6 lg:max-w-7xl lg:px-8">
-            <h2 class="text-center text-base/7 font-semibold text-indigo-400">Lino</h2>
-            <p class="mx-auto mt-2 max-w-lg text-center text-4xl font-semibold tracking-tight text-balance text-white sm:text-5xl">Todo lo que necesitas saber de mí</p>
+    <script>
+      /* Modo claro/oscuro sin parpadeo: aplica el tema guardado (o el del
+         sistema en la primera visita) antes del primer paint. */
+      (function () {
+        try {
+          var t = localStorage.getItem("cv-tema");
+          if (
+            t === "light" ||
+            (!t && window.matchMedia("(prefers-color-scheme: light)").matches)
+          ) {
+            document.documentElement.dataset.theme = "light";
+          }
+        } catch (e) {}
+      })();
+    </script>
 
-            <div class="mt-10 grid gap-4 sm:mt-16 lg:grid-cols-3 lg:grid-rows-2">
-                <div id="cv" class="relative lg:row-span-2">
-                    <div class="absolute inset-px rounded-lg bg-gray-800 lg:rounded-l-4xl"></div>
-                    <div class="relative flex h-full flex-col overflow-hidden rounded-[calc(var(--radius-lg)+1px)] p-8 sm:p-10 lg:rounded-l-[calc(2rem+1px)]">
-                        <p class="text-lg font-medium tracking-tight text-white">Currículum Vitae</p>
-                        <p class="mt-4 text-sm/6 text-gray-400">
-                            Me llamo Lino y tengo 21 años, estudio en DuocUC y me gustaría especializarme en DevOps.
-                            Actualmente me dedico a automatizar procesos de empresas con IA.
-                        </p>
-                        <p class="mt-4 text-sm/6 text-gray-400">
-                            Amplio conocimiento en tecnologías Cloud (Azure), bases de datos (PostgreSQL, MySQL, MariaDB), Redis y Telnet.
-                        </p>
-                        <p class="mt-4 text-sm/6 text-gray-400">Trabajo en PortalTerreno.com como SysAdmin.</p>
-                        <p class="mt-4 text-sm/6 text-gray-400">Soy Meta Tech Provider de Meta.</p>
-                    </div>
-                    <div class="pointer-events-none absolute inset-px rounded-lg shadow-sm outline outline-white/15 lg:rounded-l-4xl"></div>
-                </div>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500&family=JetBrains+Mono:wght@400&family=Space+Grotesk:wght@500;600;700&display=swap"
+      rel="stylesheet"
+    />
 
-                <div id="portfolio" class="relative max-lg:row-start-1">
-                    <div class="absolute inset-px rounded-lg bg-gray-800 max-lg:rounded-t-4xl"></div>
-                    <div class="relative flex h-full flex-col overflow-hidden rounded-[calc(var(--radius-lg)+1px)] p-8 sm:p-10 max-lg:rounded-t-[calc(2rem+1px)]">
-                        <p class="text-lg font-medium tracking-tight text-white">Portfolio</p>
-                        <ul class="mt-4 space-y-2 text-sm/6 text-gray-400">
-                            <li>Track de n8n y automatización</li>
-                            <li>IAxTi.cl — CRM + Chatbot 24/7</li>
-                            <li>VoxTiLabs.cl — empresa de desarrollo de software con mis compañeros de Duoc</li>
-                            <li>Participé en Build4 Venezuela</li>
-                        </ul>
-                    </div>
-                    <div class="pointer-events-none absolute inset-px rounded-lg shadow-sm outline outline-white/15 max-lg:rounded-t-4xl"></div>
-                </div>
+    <title>Lino Requena — Cofundador de VoxTi Labs | Full Stack, Automatizaciones con IA y DevOps · Santiago, Chile</title>
+    <meta
+      name="description"
+      content="Currículum de Lino Requena: cofundador de VoxTi Labs y desarrollador full stack especializado en automatizaciones con IA, agentes y DevOps en Santiago, Chile. Meta Tech Provider verificado. VPS y servidores dedicados, Docker, Dokploy, CI/CD, Cloudflare, Sentry, n8n, OpenRouter, Android, PostgreSQL, Oracle, Redis, Supabase, Vercel AI SDK, WhatsApp Business API."
+    />
+    <meta name="author" content="Lino Requena" />
+    <meta name="robots" content="index, follow, max-image-preview:large, max-snippet:-1" />
+    <meta name="language" content="es-CL" />
+    <meta name="geo.region" content="CL-RM" />
+    <meta name="geo.placename" content="Santiago, Chile" />
+    <link rel="canonical" href="https://www.liinoo.tech/" />
 
-                <div class="relative max-lg:row-start-2 lg:col-start-2 lg:row-start-2">
-                    <div class="absolute inset-px overflow-hidden rounded-lg bg-gray-800 bg-cover bg-center" style="background-image: linear-gradient(rgba(17,24,39,0.6), rgba(17,24,39,0.85)), url('https://www.levelup.com/resizer/v2/tienda-filtro-el-inesperado-proyecto-del-mejor-amigo-de-bob-esponja-YH7UCXMCJJFR3JH2Y6BAY6DT3A.jpg?auth=0c5a4d2eb5320a68278d5de8ff11714cab9001a6b01133e73dfbdf3dd737faf3&smart=true&width=1200&height=675&quality=70')"></div>
-                    <div class="relative flex h-full flex-col overflow-hidden rounded-[calc(var(--radius-lg)+1px)] p-8 sm:p-10">
-                        <p class="text-lg font-medium tracking-tight text-white">Stack</p>
-                        <div class="mt-4 flex flex-wrap gap-2">
-                            <span class="rounded-full bg-white/10 px-3 py-1 text-xs font-medium text-gray-300">Azure</span>
-                            <span class="rounded-full bg-white/10 px-3 py-1 text-xs font-medium text-gray-300">PostgreSQL</span>
-                            <span class="rounded-full bg-white/10 px-3 py-1 text-xs font-medium text-gray-300">MySQL</span>
-                            <span class="rounded-full bg-white/10 px-3 py-1 text-xs font-medium text-gray-300">MariaDB</span>
-                            <span class="rounded-full bg-white/10 px-3 py-1 text-xs font-medium text-gray-300">Redis</span>
-                            <span class="rounded-full bg-white/10 px-3 py-1 text-xs font-medium text-gray-300">n8n</span>
-                        </div>
-                    </div>
-                    <div class="pointer-events-none absolute inset-px rounded-lg shadow-sm outline outline-white/15"></div>
-                </div>
+    <meta property="og:type" content="profile" />
+    <meta property="og:locale" content="es_CL" />
+    <meta property="og:site_name" content="Lino Requena · CV" />
+    <meta property="og:title" content="Lino Requena — Cofundador de VoxTi Labs · Full Stack, IA y DevOps" />
+    <meta
+      property="og:description"
+      content="Cofundador de VoxTi Labs. Hago IAxTi, VoxIA y SentryCore — y administro los servidores donde corren. Automatizaciones con IA, agentes y DevOps. Meta Tech Provider verificado."
+    />
+    <meta property="og:url" content="https://www.liinoo.tech/" />
+    <meta property="og:image" content="https://www.liinoo.tech/og-image.jpg" />
+    <meta property="profile:first_name" content="Lino" />
+    <meta property="profile:last_name" content="Requena" />
 
-                <div id="contact" class="relative lg:row-span-2">
-                    <div class="absolute inset-px rounded-lg bg-gray-800 max-lg:rounded-b-4xl lg:rounded-r-4xl"></div>
-                    <div class="relative flex h-full flex-col overflow-hidden rounded-[calc(var(--radius-lg)+1px)] p-8 sm:p-10 max-lg:rounded-b-[calc(2rem+1px)] lg:rounded-r-[calc(2rem+1px)]">
-                        <p class="text-lg font-medium tracking-tight text-white">Mi contacto</p>
-                        <p class="mt-4 text-sm/6 text-gray-400">Escribime directo por WhatsApp.</p>
-                        <a href="https://wa.me/56937029093" class="mt-6 inline-flex w-fit items-center rounded-md bg-indigo-500 px-4 py-2 text-sm font-semibold text-white hover:bg-indigo-400">WhatsApp</a>
+    <meta name="twitter:card" content="summary_large_image" />
+    <meta name="twitter:title" content="Lino Requena — Full Stack, Automatizaciones con IA y DevOps" />
+    <meta
+      name="twitter:description"
+      content="Creador de VoxIA e IAxTi. DevOps, n8n, agentes IA y WhatsApp Business API. Meta Tech Provider verificado."
+    />
+    <meta name="twitter:image" content="https://www.liinoo.tech/og-image.jpg" />
 
-                        <div class="mt-auto pt-10">
-                            <p class="text-sm/6 text-gray-500">No tengo Twitter pero tengo X.</p>
-                            <a href="https://x.com/donaldtrump" class="text-sm font-medium text-indigo-400 hover:text-indigo-300">X →</a>
-                        </div>
-                    </div>
-                    <div class="pointer-events-none absolute inset-px rounded-lg shadow-sm outline outline-white/15 max-lg:rounded-b-4xl lg:rounded-r-4xl"></div>
-                </div>
-            </div>
-        </div>
-    </div>
-</body>
+    <script type="application/ld+json">
+    {
+      "@context": "https://schema.org",
+      "@graph": [
+        {
+          "@type": "Person",
+          "@id": "https://www.liinoo.tech/#lino-requena",
+          "name": "Lino Requena",
+          "givenName": "Lino",
+          "familyName": "Requena",
+          "jobTitle": "Cofundador de VoxTi Labs · Desarrollador Full Stack · Automatizaciones con IA · DevOps",
+          "description": "Cofundador de VoxTi Labs y desarrollador full stack especializado en automatizaciones con IA, agentes e infraestructura, con objetivo profesional en DevOps. Creador de VoxIA e IAxTi. Meta Tech Provider verificado.",
+          "url": "https://www.liinoo.tech/",
+          "nationality": "Venezuela",
+          "address": {
+            "@type": "PostalAddress",
+            "addressLocality": "Santiago",
+            "addressRegion": "Región Metropolitana",
+            "addressCountry": "CL"
+          },
+          "sameAs": ["https://github.com/LiinooRF", "https://www.linkedin.com/in/liinoo/", "https://voxtilabs.cl", "https://iaxti.cl", "https://sentry.voxtilabs.cl"],
+          "knowsLanguage": [
+            { "@type": "Language", "name": "Español", "alternateName": "es" },
+            { "@type": "Language", "name": "Inglés", "alternateName": "en" }
+          ],
+          "alumniOf": [
+            { "@type": "CollegeOrUniversity", "name": "Duoc UC" },
+            { "@type": "EducationalOrganization", "name": "Coderhouse" }
+          ],
+          "worksFor": { "@type": "Organization", "name": "VoxTi Labs", "url": "https://voxtilabs.cl" },
+          "hasCredential": {
+            "@type": "EducationalOccupationalCredential",
+            "name": "Meta Tech Provider verificado",
+            "credentialCategory": "Acreditación de proveedor tecnológico",
+            "recognizedBy": { "@type": "Organization", "name": "Meta" }
+          },
+          "knowsAbout": [
+            "DevOps",
+            "Administración de servidores VPS",
+            "Servidores dedicados",
+            "SysAdmin Linux",
+            "Docker",
+            "Dokploy",
+            "CI/CD",
+            "Nginx",
+            "Traefik",
+            "Cloudflare firewall y WAF",
+            "Vercel",
+            "Sentry",
+            "Grafana",
+            "Monitoreo y observabilidad",
+            "Agentes de IA",
+            "Vercel AI SDK",
+            "Gemini ADK",
+            "OpenRouter",
+            "Integración de LLMs",
+            "n8n",
+            "Automatización de voz",
+            "Automatización de procesos",
+            "PostgreSQL",
+            "Oracle",
+            "Redis",
+            "Supabase",
+            "SQL Server",
+            "TypeScript",
+            "Python",
+            "Java",
+            "Node.js",
+            "React",
+            "Tailwind CSS",
+            "WhatsApp Business API",
+            "APIs de Meta",
+            "Telegram",
+            "Chatwoot",
+            "Pipedrive",
+            "Mailgun",
+            "Integración de APIs",
+            "SEO",
+            "AEO",
+            "Meta Ads",
+            "Campañas publicitarias en Instagram y Facebook",
+            "WordPress",
+            "CRM omnicanal"
+          ]
+        },
+        {
+          "@type": "ProfilePage",
+          "@id": "https://www.liinoo.tech/#profilepage",
+          "url": "https://www.liinoo.tech/",
+          "name": "Currículum de Lino Requena",
+          "inLanguage": "es-CL",
+          "mainEntity": { "@id": "https://www.liinoo.tech/#lino-requena" }
+        },
+        {
+          "@type": "SoftwareApplication",
+          "name": "VoxIA",
+          "applicationCategory": "BusinessApplication",
+          "description": "Voz humana automatizada que llama al contacto apenas entra el lead y sincroniza el seguimiento de cada llamada a su CRM. Opera hoy en una municipalidad regional y en una inmobiliaria.",
+          "author": { "@id": "https://www.liinoo.tech/#lino-requena" },
+          "offers": { "@type": "Offer", "availability": "https://schema.org/InStock" }
+        },
+        {
+          "@type": "MobileApplication",
+          "name": "SentryCore",
+          "applicationCategory": "BusinessApplication",
+          "operatingSystem": "Android",
+          "description": "Software de rondas de guardias con NFC y GPS para empresas de seguridad privada. El guardia marca cada punto con NFC, el recorrido queda registrado durante el turno y el informe con mapa se genera solo. Preparado para la Ley 21.719.",
+          "url": "https://sentry.voxtilabs.cl",
+          "installUrl": "https://play.google.com/store/apps/details?id=com.voxtilabs.sentrycore",
+          "author": { "@id": "https://www.liinoo.tech/#lino-requena" },
+          "publisher": { "@type": "Organization", "name": "VoxTi Labs", "url": "https://voxtilabs.cl" },
+          "offers": { "@type": "Offer", "availability": "https://schema.org/InStock" }
+        },
+        {
+          "@type": "SoftwareApplication",
+          "name": "IAxTi",
+          "applicationCategory": "BusinessApplication",
+          "description": "IA de WhatsApp para pymes: le cargas el catálogo y la agenda, y ella responde, agenda y pasa la conversación cuando algo se le escapa. Integración oficial con la API de WhatsApp Business de Meta.",
+          "url": "https://iaxti.cl",
+          "author": { "@id": "https://www.liinoo.tech/#lino-requena" },
+          "offers": { "@type": "Offer", "availability": "https://schema.org/InStock" }
+        },
+        {
+          "@type": "FAQPage",
+          "@id": "https://www.liinoo.tech/#faq",
+          "mainEntity": [
+            {
+              "@type": "Question",
+              "name": "¿Quién es Lino Requena?",
+              "acceptedAnswer": {
+                "@type": "Answer",
+                "text": "Lino Requena es un desarrollador full stack venezolano radicado en Santiago, Chile, especializado en automatizaciones con IA, agentes e infraestructura, con objetivo profesional en DevOps. Es cofundador de VoxTi Labs (voxtilabs.cl), donde creó VoxIA (voz humana automatizada que opera en una municipalidad regional y en una inmobiliaria), IAxTi y SentryCore (app publicada en Google Play). Es Meta Tech Provider verificado."
+              }
+            },
+            {
+              "@type": "Question",
+              "name": "¿Qué tecnologías maneja Lino Requena?",
+              "acceptedAnswer": {
+                "@type": "Answer",
+                "text": "DevOps e infraestructura: VPS, servidores dedicados, SysAdmin Linux, Docker, Dokploy, CI/CD, Nginx, Traefik, Cloudflare y Vercel. Observabilidad con Sentry y Grafana. IA y automatización: agentes de IA, Vercel AI SDK, OpenRouter, integración de LLMs y n8n. Bases de datos: PostgreSQL, Oracle, Redis, Supabase y SQL Server. Lenguajes: TypeScript, Python, Java y Node.js con React y Tailwind CSS. Integraciones: WhatsApp Business API, APIs de Meta, Telegram, Chatwoot, Pipedrive y Mailgun. Web: SEO y AEO."
+              }
+            },
+            {
+              "@type": "Question",
+              "name": "¿Qué es VoxIA?",
+              "acceptedAnswer": {
+                "@type": "Answer",
+                "text": "VoxIA es una automatización de voz humana desarrollada por Lino Requena, cofundador de VoxTi Labs, que llama al contacto apenas entra el lead y sincroniza el seguimiento de cada llamada a su CRM. Opera hoy en el número público de atención de una municipalidad regional y en una inmobiliaria."
+              }
+            },
+            {
+              "@type": "Question",
+              "name": "¿Qué es IAxTi?",
+              "acceptedAnswer": {
+                "@type": "Answer",
+                "text": "IAxTi es tu propia IA para el WhatsApp del negocio: le cargas el catálogo y la agenda, y ella responde, agenda y pasa la conversación cuando algo se le escapa. Corre sobre una IA de verdad —no un chatbot de respuestas fijas— con integración oficial de Meta Tech Provider."
+              }
+            },
+            {
+              "@type": "Question",
+              "name": "¿Qué es SentryCore?",
+              "acceptedAnswer": {
+                "@type": "Answer",
+                "text": "SentryCore es un software chileno de rondas de guardias con NFC y GPS desarrollado por Lino Requena en VoxTi Labs. El guardia marca cada punto con NFC, el recorrido queda registrado durante el turno y el informe con mapa se genera solo. La app del guardia está publicada en Google Play y el panel del supervisor corre en el navegador. Está preparado para la Ley 21.719."
+              }
+            },
+            {
+              "@type": "Question",
+              "name": "¿Cómo contactar a Lino Requena?",
+              "acceptedAnswer": {
+                "@type": "Answer",
+                "text": "Desde la sección de contacto de su sitio web www.liinoo.tech, donde el correo se muestra con un clic, o a través de GitHub en github.com/LiinooRF. Está ubicado en Santiago, Chile."
+              }
+            }
+          ]
+        }
+      ]
+    }
+    </script>
+    <script type="module" crossorigin src="/assets/index-QjUgjbpj.js"></script>
+    <link rel="stylesheet" crossorigin href="/assets/index-_Wtl8ITp.css">
+  </head>
+
+  <body>
+    <div id="root"></div>
+  </body>
 </html>

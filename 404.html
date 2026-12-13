@@ -1,0 +1,249 @@
+<!DOCTYPE html>
+<html lang="es-CL">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+
+    <script>
+      /* Modo claro/oscuro sin parpadeo: aplica el tema guardado (o el del
+         sistema en la primera visita) antes del primer paint. */
+      (function () {
+        try {
+          var t = localStorage.getItem("cv-tema");
+          if (
+            t === "light" ||
+            (!t && window.matchMedia("(prefers-color-scheme: light)").matches)
+          ) {
+            document.documentElement.dataset.theme = "light";
+          }
+        } catch (e) {}
+      })();
+    </script>
+
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500&family=JetBrains+Mono:wght@400&family=Space+Grotesk:wght@500;600;700&display=swap"
+      rel="stylesheet"
+    />
+
+    <title>Lino Requena — Cofundador de VoxTi Labs | Full Stack, Automatizaciones con IA y DevOps · Santiago, Chile</title>
+    <meta
+      name="description"
+      content="Currículum de Lino Requena: cofundador de VoxTi Labs y desarrollador full stack especializado en automatizaciones con IA, agentes y DevOps en Santiago, Chile. Meta Tech Provider verificado. VPS y servidores dedicados, Docker, Dokploy, CI/CD, Cloudflare, Sentry, n8n, OpenRouter, Android, PostgreSQL, Oracle, Redis, Supabase, Vercel AI SDK, WhatsApp Business API."
+    />
+    <meta name="author" content="Lino Requena" />
+    <meta name="robots" content="index, follow, max-image-preview:large, max-snippet:-1" />
+    <meta name="language" content="es-CL" />
+    <meta name="geo.region" content="CL-RM" />
+    <meta name="geo.placename" content="Santiago, Chile" />
+    <link rel="canonical" href="https://www.liinoo.tech/" />
+
+    <meta property="og:type" content="profile" />
+    <meta property="og:locale" content="es_CL" />
+    <meta property="og:site_name" content="Lino Requena · CV" />
+    <meta property="og:title" content="Lino Requena — Cofundador de VoxTi Labs · Full Stack, IA y DevOps" />
+    <meta
+      property="og:description"
+      content="Cofundador de VoxTi Labs. Hago IAxTi, VoxIA y SentryCore — y administro los servidores donde corren. Automatizaciones con IA, agentes y DevOps. Meta Tech Provider verificado."
+    />
+    <meta property="og:url" content="https://www.liinoo.tech/" />
+    <meta property="og:image" content="https://www.liinoo.tech/og-image.jpg" />
+    <meta property="profile:first_name" content="Lino" />
+    <meta property="profile:last_name" content="Requena" />
+
+    <meta name="twitter:card" content="summary_large_image" />
+    <meta name="twitter:title" content="Lino Requena — Full Stack, Automatizaciones con IA y DevOps" />
+    <meta
+      name="twitter:description"
+      content="Creador de VoxIA e IAxTi. DevOps, n8n, agentes IA y WhatsApp Business API. Meta Tech Provider verificado."
+    />
+    <meta name="twitter:image" content="https://www.liinoo.tech/og-image.jpg" />
+
+    <script type="application/ld+json">
+    {
+      "@context": "https://schema.org",
+      "@graph": [
+        {
+          "@type": "Person",
+          "@id": "https://www.liinoo.tech/#lino-requena",
+          "name": "Lino Requena",
+          "givenName": "Lino",
+          "familyName": "Requena",
+          "jobTitle": "Cofundador de VoxTi Labs · Desarrollador Full Stack · Automatizaciones con IA · DevOps",
+          "description": "Cofundador de VoxTi Labs y desarrollador full stack especializado en automatizaciones con IA, agentes e infraestructura, con objetivo profesional en DevOps. Creador de VoxIA e IAxTi. Meta Tech Provider verificado.",
+          "url": "https://www.liinoo.tech/",
+          "nationality": "Venezuela",
+          "address": {
+            "@type": "PostalAddress",
+            "addressLocality": "Santiago",
+            "addressRegion": "Región Metropolitana",
+            "addressCountry": "CL"
+          },
+          "sameAs": ["https://github.com/LiinooRF", "https://www.linkedin.com/in/liinoo/", "https://voxtilabs.cl", "https://iaxti.cl", "https://sentry.voxtilabs.cl"],
+          "knowsLanguage": [
+            { "@type": "Language", "name": "Español", "alternateName": "es" },
+            { "@type": "Language", "name": "Inglés", "alternateName": "en" }
+          ],
+          "alumniOf": [
+            { "@type": "CollegeOrUniversity", "name": "Duoc UC" },
+            { "@type": "EducationalOrganization", "name": "Coderhouse" }
+          ],
+          "worksFor": { "@type": "Organization", "name": "VoxTi Labs", "url": "https://voxtilabs.cl" },
+          "hasCredential": {
+            "@type": "EducationalOccupationalCredential",
+            "name": "Meta Tech Provider verificado",
+            "credentialCategory": "Acreditación de proveedor tecnológico",
+            "recognizedBy": { "@type": "Organization", "name": "Meta" }
+          },
+          "knowsAbout": [
+            "DevOps",
+            "Administración de servidores VPS",
+            "Servidores dedicados",
+            "SysAdmin Linux",
+            "Docker",
+            "Dokploy",
+            "CI/CD",
+            "Nginx",
+            "Traefik",
+            "Cloudflare firewall y WAF",
+            "Vercel",
+            "Sentry",
+            "Grafana",
+            "Monitoreo y observabilidad",
+            "Agentes de IA",
+            "Vercel AI SDK",
+            "Gemini ADK",
+            "OpenRouter",
+            "Integración de LLMs",
+            "n8n",
+            "Automatización de voz",
+            "Automatización de procesos",
+            "PostgreSQL",
+            "Oracle",
+            "Redis",
+            "Supabase",
+            "SQL Server",
+            "TypeScript",
+            "Python",
+            "Java",
+            "Node.js",
+            "React",
+            "Tailwind CSS",
+            "WhatsApp Business API",
+            "APIs de Meta",
+            "Telegram",
+            "Chatwoot",
+            "Pipedrive",
+            "Mailgun",
+            "Integración de APIs",
+            "SEO",
+            "AEO",
+            "Meta Ads",
+            "Campañas publicitarias en Instagram y Facebook",
+            "WordPress",
+            "CRM omnicanal"
+          ]
+        },
+        {
+          "@type": "ProfilePage",
+          "@id": "https://www.liinoo.tech/#profilepage",
+          "url": "https://www.liinoo.tech/",
+          "name": "Currículum de Lino Requena",
+          "inLanguage": "es-CL",
+          "mainEntity": { "@id": "https://www.liinoo.tech/#lino-requena" }
+        },
+        {
+          "@type": "SoftwareApplication",
+          "name": "VoxIA",
+          "applicationCategory": "BusinessApplication",
+          "description": "Voz humana automatizada que llama al contacto apenas entra el lead y sincroniza el seguimiento de cada llamada a su CRM. Opera hoy en una municipalidad regional y en una inmobiliaria.",
+          "author": { "@id": "https://www.liinoo.tech/#lino-requena" },
+          "offers": { "@type": "Offer", "availability": "https://schema.org/InStock" }
+        },
+        {
+          "@type": "MobileApplication",
+          "name": "SentryCore",
+          "applicationCategory": "BusinessApplication",
+          "operatingSystem": "Android",
+          "description": "Software de rondas de guardias con NFC y GPS para empresas de seguridad privada. El guardia marca cada punto con NFC, el recorrido queda registrado durante el turno y el informe con mapa se genera solo. Preparado para la Ley 21.719.",
+          "url": "https://sentry.voxtilabs.cl",
+          "installUrl": "https://play.google.com/store/apps/details?id=com.voxtilabs.sentrycore",
+          "author": { "@id": "https://www.liinoo.tech/#lino-requena" },
+          "publisher": { "@type": "Organization", "name": "VoxTi Labs", "url": "https://voxtilabs.cl" },
+          "offers": { "@type": "Offer", "availability": "https://schema.org/InStock" }
+        },
+        {
+          "@type": "SoftwareApplication",
+          "name": "IAxTi",
+          "applicationCategory": "BusinessApplication",
+          "description": "IA de WhatsApp para pymes: le cargas el catálogo y la agenda, y ella responde, agenda y pasa la conversación cuando algo se le escapa. Integración oficial con la API de WhatsApp Business de Meta.",
+          "url": "https://iaxti.cl",
+          "author": { "@id": "https://www.liinoo.tech/#lino-requena" },
+          "offers": { "@type": "Offer", "availability": "https://schema.org/InStock" }
+        },
+        {
+          "@type": "FAQPage",
+          "@id": "https://www.liinoo.tech/#faq",
+          "mainEntity": [
+            {
+              "@type": "Question",
+              "name": "¿Quién es Lino Requena?",
+              "acceptedAnswer": {
+                "@type": "Answer",
+                "text": "Lino Requena es un desarrollador full stack venezolano radicado en Santiago, Chile, especializado en automatizaciones con IA, agentes e infraestructura, con objetivo profesional en DevOps. Es cofundador de VoxTi Labs (voxtilabs.cl), donde creó VoxIA (voz humana automatizada que opera en una municipalidad regional y en una inmobiliaria), IAxTi y SentryCore (app publicada en Google Play). Es Meta Tech Provider verificado."
+              }
+            },
+            {
+              "@type": "Question",
+              "name": "¿Qué tecnologías maneja Lino Requena?",
+              "acceptedAnswer": {
+                "@type": "Answer",
+                "text": "DevOps e infraestructura: VPS, servidores dedicados, SysAdmin Linux, Docker, Dokploy, CI/CD, Nginx, Traefik, Cloudflare y Vercel. Observabilidad con Sentry y Grafana. IA y automatización: agentes de IA, Vercel AI SDK, OpenRouter, integración de LLMs y n8n. Bases de datos: PostgreSQL, Oracle, Redis, Supabase y SQL Server. Lenguajes: TypeScript, Python, Java y Node.js con React y Tailwind CSS. Integraciones: WhatsApp Business API, APIs de Meta, Telegram, Chatwoot, Pipedrive y Mailgun. Web: SEO y AEO."
+              }
+            },
+            {
+              "@type": "Question",
+              "name": "¿Qué es VoxIA?",
+              "acceptedAnswer": {
+                "@type": "Answer",
+                "text": "VoxIA es una automatización de voz humana desarrollada por Lino Requena, cofundador de VoxTi Labs, que llama al contacto apenas entra el lead y sincroniza el seguimiento de cada llamada a su CRM. Opera hoy en el número público de atención de una municipalidad regional y en una inmobiliaria."
+              }
+            },
+            {
+              "@type": "Question",
+              "name": "¿Qué es IAxTi?",
+              "acceptedAnswer": {
+                "@type": "Answer",
+                "text": "IAxTi es tu propia IA para el WhatsApp del negocio: le cargas el catálogo y la agenda, y ella responde, agenda y pasa la conversación cuando algo se le escapa. Corre sobre una IA de verdad —no un chatbot de respuestas fijas— con integración oficial de Meta Tech Provider."
+              }
+            },
+            {
+              "@type": "Question",
+              "name": "¿Qué es SentryCore?",
+              "acceptedAnswer": {
+                "@type": "Answer",
+                "text": "SentryCore es un software chileno de rondas de guardias con NFC y GPS desarrollado por Lino Requena en VoxTi Labs. El guardia marca cada punto con NFC, el recorrido queda registrado durante el turno y el informe con mapa se genera solo. La app del guardia está publicada en Google Play y el panel del supervisor corre en el navegador. Está preparado para la Ley 21.719."
+              }
+            },
+            {
+              "@type": "Question",
+              "name": "¿Cómo contactar a Lino Requena?",
+              "acceptedAnswer": {
+                "@type": "Answer",
+                "text": "Desde la sección de contacto de su sitio web www.liinoo.tech, donde el correo se muestra con un clic, o a través de GitHub en github.com/LiinooRF. Está ubicado en Santiago, Chile."
+              }
+            }
+          ]
+        }
+      ]
+    }
+    </script>
+    <script type="module" crossorigin src="/assets/index-QjUgjbpj.js"></script>
+    <link rel="stylesheet" crossorigin href="/assets/index-_Wtl8ITp.css">
+  </head>
+
+  <body>
+    <div id="root"></div>
+  </body>
+</html>
